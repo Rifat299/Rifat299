@@ -17,6 +17,7 @@ Tools & Technologies:
 * Fortran
 * Mathematica
 * HTML & CSS
+* WordPress
 
 Currently Learning:
 
