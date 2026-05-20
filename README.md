@@ -1,16 +1,24 @@
 ## Hi there 👋
+I'm Rifat Hossain 
 
-<!--
-**Rifat299/Rifat299** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied Mathematics student from University of Dhaka
 
-Here are some ideas to get you started:
+Interests:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Artificial Intelligence & Large Language Models (LLMs)
+* Linear Algebra
+* Probability & Statistics
+* Mathematical Modeling
+* Applied Calculus
+
+Tools & Technologies:
+
+* C Programming
+* Fortran
+* Mathematica
+* HTML & CSS
+
+Currently Learning:
+
+* Python (NumPy, Matplotlib)
+* Neural networks and Deep Learning foundations
